@@ -1,6 +1,6 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
-# SPDX-FileCopyrightText: 2010, 2014, 2016, 2018, 2022, 2025 Tommi Nieminen <translator@legisign.org>
+# SPDX-FileCopyrightText: 2010, 2014, 2016, 2018, 2022, 2025, 2026 Tommi Nieminen <translator@legisign.org>
 # Lasse Liehu <lasse.liehu@gmail.com>, 2012, 2013, 2014, 2015, 2016.
 #
 # KDE Finnish translation sprint participants:
@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: partitionmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 01:10+0000\n"
-"PO-Revision-Date: 2025-07-28 11:10+0300\n"
+"PO-Revision-Date: 2026-11-19 18:32+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -609,16 +609,10 @@ msgid "SSD Available Reserved Space"
 msgstr "SSD:n käytettävissä oleva varattu tila"
 
 #: core/smartattribute.cpp:114
-#, fuzzy, kde-format
-#| msgctxt "SMART attr description"
-#| msgid ""
-#| "Count of available reserved blocks as percentage of the total number of "
-#| "reserved blocks"
+#, kde-format
 msgctxt "SMART attr description"
 msgid "Number of available reserved space as a percentage of reserved space."
-msgstr ""
-"Käytettävissä olevien varattujen lohkojen määrä suhteessa varattujen "
-"lohkojen kokonaismäärään"
+msgstr "Käytettävissä oleva vapaa tila suhteessa varattuun tilaan."
 
 #: core/smartattribute.cpp:115
 #, kde-format
@@ -1275,13 +1269,13 @@ msgstr "Käynnissä ollessa kulunut aika"
 #, kde-format
 msgctxt "SMART attr name"
 msgid "Unrecoverable ECC Count"
-msgstr ""
+msgstr "Palautuskelvoton ECC-määrä"
 
 #: core/smartattribute.cpp:169
 #, kde-format
 msgctxt "SMART attr description"
 msgid "Count of unrecoverable ECC errors"
-msgstr ""
+msgstr "Palautumiskelvottomien ECC-virheiden määrä"
 
 #: core/smartattribute.cpp:170
 #, kde-format
@@ -1376,74 +1370,67 @@ msgid "Number of &quot;Free Fall Events&quot; detected"
 msgstr "Havaittuja ”vapaan pudotuksen tapahtumia”"
 
 #: core/smartnvmehealth.cpp:51
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item:intable"
-#| msgid "warning"
+#, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Critical warning"
-msgstr "varoitus"
+msgstr "Vakava varoitus"
 
 #: core/smartnvmehealth.cpp:53
-#, fuzzy, kde-kuit-format
-#| msgid "Available"
+#, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Available spare"
-msgstr "Vapaana"
+msgstr "Käytettävissä oleva varatila"
 
 #: core/smartnvmehealth.cpp:55
 #, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Available spare threshold"
-msgstr ""
+msgstr "Vapaan varatilan kynnys"
 
 #: core/smartnvmehealth.cpp:57
 #, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Percentage used"
-msgstr ""
+msgstr "% käytössä"
 
 #: core/smartnvmehealth.cpp:59
 #, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Data read"
-msgstr ""
+msgstr "Dataa luettu"
 
 #: core/smartnvmehealth.cpp:61
 #, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Data written"
-msgstr ""
+msgstr "Dataa kirjoitettu"
 
 #: core/smartnvmehealth.cpp:63
 #, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Host read commands"
-msgstr ""
+msgstr "Koneen lukukomennot"
 
 #: core/smartnvmehealth.cpp:65
 #, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Host write commands"
-msgstr ""
+msgstr "Koneen kirjoituskomennot"
 
 #: core/smartnvmehealth.cpp:67
 #, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Controller busy time"
-msgstr ""
+msgstr "Ohjaimen varattuusaika"
 
 #: core/smartnvmehealth.cpp:69
-#, fuzzy, kde-kuit-format
-#| msgctxt "SMART attr name"
-#| msgid "Power Cycle Count"
+#, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Power cycles"
-msgstr "Kiintolevyaseman käynnistyskerrat"
+msgstr "Käynnistyskertoja"
 
 #: core/smartnvmehealth.cpp:71
-#, fuzzy, kde-kuit-format
-#| msgctxt "SMART attr name"
-#| msgid "Power-On Hours"
+#, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Power on hours"
 msgstr "Käynnissäoloaika tunteina"
@@ -1452,51 +1439,49 @@ msgstr "Käynnissäoloaika tunteina"
 #, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Unsafe shutdowns"
-msgstr ""
+msgstr "Turvattomat sammutukset"
 
 #: core/smartnvmehealth.cpp:75
 #, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Media and data integrity errors"
-msgstr ""
+msgstr "Media- ja dataeheysvirheet"
 
 #: core/smartnvmehealth.cpp:77
 #, kde-kuit-format
 msgctxt "@label NVMe health"
 msgid "Error information log entries"
-msgstr ""
+msgstr "Virhetiedon lokitietueet"
 
 #: core/smartnvmehealth.cpp:88
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item uuid"
-#| msgid "(none)"
+#, kde-kuit-format
 msgctxt "@item:intable NVMe critical warning, %1 is the raw value"
 msgid "%1 (none)"
-msgstr "(ei mitään)"
+msgstr "%1 (ei mitään)"
 
 #: core/smartnvmehealth.cpp:92
 #, kde-kuit-format
 msgctxt "@item:intable NVMe critical warning"
 msgid "available spare below threshold"
-msgstr ""
+msgstr "kynnyksen alle jäävä vapaa varatila"
 
 #: core/smartnvmehealth.cpp:94
 #, kde-kuit-format
 msgctxt "@item:intable NVMe critical warning"
 msgid "temperature threshold exceeded"
-msgstr ""
+msgstr "lämpötilakynnys ylitetty"
 
 #: core/smartnvmehealth.cpp:96
 #, kde-kuit-format
 msgctxt "@item:intable NVMe critical warning"
 msgid "reliability degraded"
-msgstr ""
+msgstr "luotettavuus heikentynyt"
 
 #: core/smartnvmehealth.cpp:98
 #, kde-kuit-format
 msgctxt "@item:intable NVMe critical warning"
 msgid "media in read-only mode"
-msgstr ""
+msgstr "media vain luku -tilassa"
 
 #: core/smartnvmehealth.cpp:100
 #, kde-kuit-format
@@ -1508,20 +1493,16 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@item:intable NVMe critical warning"
 msgid "persistent memory region read-only"
-msgstr ""
+msgstr "pysyvän muistin alue, vain luku"
 
 #: core/smartnvmehealth.cpp:104
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item:intext unit"
-#| msgid "(unknown unit)"
+#, kde-kuit-format
 msgctxt "@item:intable NVMe critical warning"
 msgid "unknown warning"
-msgstr "(tuntematon yksikkö)"
+msgstr "tuntematon varoitus"
 
 #: core/smartnvmehealth.cpp:106
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress job status (error, warning, ...)"
-#| msgid "%1: %2"
+#, kde-kuit-format
 msgctxt ""
 "@item:intable NVMe critical warning, %1 is the raw value, %2 the list of "
 "warnings"
@@ -1529,44 +1510,40 @@ msgid "%1: %2"
 msgstr "%1: %2"
 
 #: core/smartnvmehealth.cpp:113 core/smartstatus.cpp:89
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item partition table name"
-#| msgid "unknown"
+#, kde-kuit-format
 msgctxt "@item:intable"
 msgid "unknown"
 msgstr "tuntematon"
 
 #: core/smartnvmehealth.cpp:122
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress job status (error, warning, ...)"
-#| msgid "%1: %2"
+#, kde-kuit-format
 msgctxt "@item:intable percentage"
 msgid "%1%"
-msgstr "%1: %2"
+msgstr "%1 %"
 
 #: core/smartnvmehealth.cpp:128
 #, kde-kuit-format
 msgctxt "@item:intable NVMe data units of 512000 bytes"
 msgid "%1 data unit"
 msgid_plural "%1 data units"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 datayksikkö"
+msgstr[1] "%1 datayksikköä"
 
 #: core/smartnvmehealth.cpp:133
 #, kde-kuit-format
 msgctxt "@item:intable"
 msgid "%1 minute"
 msgid_plural "%1 minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 minuutti"
+msgstr[1] "%1 minuuttia"
 
 #: core/smartnvmehealth.cpp:136
 #, kde-kuit-format
 msgctxt "@item:intable"
 msgid "%1 hour"
 msgid_plural "%1 hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 tunti"
+msgstr[1] "%1 tuntia"
 
 #: core/smartstatus.cpp:93
 #, kde-kuit-format
@@ -1630,20 +1607,16 @@ msgid "Self test in progress"
 msgstr "Itsetestaus käynnissä"
 
 #: core/smartstatus.cpp:128
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:credit"
-#| msgid "LVM support"
+#, kde-kuit-format
 msgctxt "@item"
 msgid "Not supported"
-msgstr "LVM-tuki"
+msgstr "Ei tuettu"
 
 #: core/smartstatus.cpp:131
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item"
-#| msgid "Self test in progress"
+#, kde-kuit-format
 msgctxt "@item"
 msgid "No self test results"
-msgstr "Itsetestaus käynnissä"
+msgstr "Ei itsetestaustuloksia"
 
 #: core/smartstatus.cpp:134
 #, kde-kuit-format
@@ -1652,12 +1625,10 @@ msgid "Success"
 msgstr "Onnistui"
 
 #: core/smartstatus.cpp:138
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item partition table name"
-#| msgid "unknown"
+#, kde-kuit-format
 msgctxt "@item"
 msgid "Unknown"
-msgstr "tuntematon"
+msgstr "Tuntematon"
 
 #: core/smartstatus.cpp:147
 #, kde-kuit-format
@@ -1696,59 +1667,43 @@ msgid "Disk failure is imminent. Backup all data!"
 msgstr "Levyn rikkoutuminen odotettavissa. Varmuuskopioi kaikki tiedot!"
 
 #: fs/bcachefs.cpp:120
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid ""
-#| "Resizing Btrfs file system on partition <filename>%1</filename> failed: "
-#| "Could not create temp dir."
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid ""
 "Resizing Bcachefs file system on partition <filename>%1</filename> failed: "
 "Could not create temp dir."
 msgstr ""
-"Osion <filename>%1</filename> btrfs-tiedostojärjestelmän koon muuttaminen "
+"Osion <filename>%1</filename> Bcachefs-tiedostojärjestelmän koon muuttaminen "
 "epäonnistui: väliaikaiskansiota ei voitu luoda."
 
 #: fs/bcachefs.cpp:136 fs/bcachefs.cpp:158
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid ""
-#| "Resizing Btrfs file system on partition <filename>%1</filename> failed: "
-#| "btrfs file system resize failed."
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid ""
 "Resizing Bcachefs file system on partition <filename>%1</filename> failed: "
 "bcachefs device resize command failed."
 msgstr ""
-"Osio <filename>%1</filename> btrfs-tiedostojärjestelmän koon muuttaminen "
-"epäonnistui: btrfs-tiedostojärjestelmän koon muuttaminen epäonnistui."
+"Osio <filename>%1</filename> Bcachefs-tiedostojärjestelmän koon muuttaminen "
+"epäonnistui: Bcachefs-laitteen koonmuutoskomento epäonnistui."
 
 #: fs/bcachefs.cpp:141
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid ""
-#| "<warning>Resizing Btrfs file system on partition <filename>%1</filename>: "
-#| "Unmount failed.</warning>"
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid ""
 "<warning>Resizing Bcachefs file system on partition <filename>%1</filename>: "
 "Unmount failed.</warning>"
 msgstr ""
-"<warning>Osion <filename>%1</filename> btrfs-tiedostojärjestelmän koon "
+"<warning>Osion <filename>%1</filename> Bcachefs-tiedostojärjestelmän koon "
 "muuttaminen epäonnistui: irrottaminen epäonnistui.</warning>"
 
 #: fs/bcachefs.cpp:144
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid ""
-#| "Resizing Btrfs file system on partition <filename>%1</filename> failed: "
-#| "Initial mount failed."
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid ""
 "Resizing Bcachefs file system on partition <filename>%1</filename> failed: "
 "Initial mount failed."
 msgstr ""
-"Osion <filename>%1</filename> btrfs-tiedostojärjestelmän koon muuttaminen "
+"Osion <filename>%1</filename> Bcachefs-tiedostojärjestelmän koon muuttaminen "
 "epäonnistui: alustava liittäminen epäonnistui."
 
 #: fs/btrfs.cpp:213
@@ -1792,41 +1747,40 @@ msgstr ""
 "epäonnistui: alustava liittäminen epäonnistui."
 
 #: fs/clustersize.cpp:108
-#, fuzzy, kde-kuit-format
-#| msgid "Edit the mount options for this file system:"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "Choosing the cluster size is not supported for this file system."
-msgstr "Muokkaa tämän tiedostojärjestelmän liitosvalitsimia:"
+msgstr "Tälle tiedostojärjestelmälle klusterikoon valintaa ei tueta."
 
 #: fs/clustersize.cpp:112
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The cluster size must be given as an integer number of bytes."
-msgstr ""
+msgstr "Klusterikoko tulee antaa tavumäärän kokonaislukuna."
 
 #: fs/clustersize.cpp:116
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The cluster size (%1 bytes) must be a positive number."
-msgstr ""
+msgstr "Klusterikoon (%1 tavua) on oltava positiivinen luku."
 
 #: fs/clustersize.cpp:118
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The cluster size (%1 bytes) must be a power of two."
-msgstr ""
+msgstr "Klusterikoon (%1 tavua) on oltava 2:n potenssi."
 
 #: fs/clustersize.cpp:126
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The requested FAT sector size is not an integer power of two."
-msgstr ""
+msgstr "FATin pyydetty sektorikoko ei ole 2:n kokonaislukupotenssi."
 
 #: fs/clustersize.cpp:129
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The requested FAT sector size (%1 bytes) must be between 512 and 32768."
-msgstr ""
+msgstr "FATin sektorikoon (pyydetty %1 tavua) on oltava väliltä 512–32 768."
 
 #: fs/clustersize.cpp:135
 #, kde-kuit-format
@@ -1835,6 +1789,8 @@ msgid ""
 "The requested FAT sectors-per-cluster value is not an integer power of two "
 "from 1 to 128."
 msgstr ""
+"FATin pyydetty sektoria/klusteri-arvo ei ole 2:n kokonaislukupotenssi "
+"väliltä 1–128."
 
 #: fs/clustersize.cpp:138 fs/clustersize.cpp:147
 #, kde-kuit-format
@@ -1842,7 +1798,7 @@ msgctxt "@info"
 msgid ""
 "The cluster size (%1 bytes) must be a whole multiple of the sector size (%2 "
 "bytes)."
-msgstr ""
+msgstr "Klusterikoon (%1 tavua) on oltava sektorikoon (%2 tavua) monikerta."
 
 #: fs/clustersize.cpp:142
 #, kde-kuit-format
@@ -1859,6 +1815,8 @@ msgid ""
 "The requested cluster size (%1 bytes) and sectors-per-cluster value (%2) do "
 "not agree."
 msgstr ""
+"Pyydetty klusterikoko (%1 tavua) ja sektoria/klusteri-arvo (%2) eivät sovi "
+"yhteen."
 
 #: fs/clustersize.cpp:153
 #, kde-kuit-format
@@ -1867,6 +1825,8 @@ msgid ""
 "The cluster size (%1 bytes) is outside the range this file system supports "
 "(%2 to %3 bytes)."
 msgstr ""
+"Klusterikoko (%1 tavua) ei ole tiedostojärjestelmän tukemalla välillä (%2–%3 "
+"tavua)."
 
 #: fs/clustersize.cpp:156
 #, kde-kuit-format
@@ -1874,6 +1834,7 @@ msgctxt "@info"
 msgid ""
 "The cluster size (%1 bytes) is larger than the whole file system (%2 bytes)."
 msgstr ""
+"Klusterikoko (%1 tavua) on suurempi kuin koko tiedostojärjestelmä (%2 tavua)."
 
 #: fs/clustersize.cpp:161
 #, kde-kuit-format
@@ -1882,6 +1843,8 @@ msgid ""
 "A cluster size of %1 bytes leaves fewer than the 4085 data clusters a FAT16 "
 "file system needs. Choose a smaller cluster size."
 msgstr ""
+"%1 tavun klusterikoko jättää vähemmän kuin FAT16-tiedostojärjestelmän "
+"vaatimat 4085 dataklusteria. Valitse pienempi klusterikoko."
 
 #: fs/clustersize.cpp:163
 #, kde-kuit-format
@@ -1890,6 +1853,8 @@ msgid ""
 "A cluster size of %1 bytes leaves fewer than the 65525 data clusters a FAT32 "
 "file system needs. Choose a smaller cluster size."
 msgstr ""
+"%1 tavun klusterikoko jättää vähemmän kuin FAT32-tiedostojärjestelmän "
+"vaatimat 65 525 dataklusteria. Valitse pienempi klusterikoko."
 
 #: fs/fat12.cpp:172
 #, kde-kuit-format
@@ -1928,84 +1893,76 @@ msgid "ext4"
 msgstr "ext4"
 
 #: fs/filesystem.cpp:574
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item filesystem name"
-#| msgid "linuxswap"
+#, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "Linux swap"
-msgstr "linuxswap"
+msgstr "Linux-sivutus"
 
 #: fs/filesystem.cpp:575
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item filesystem name"
-#| msgid "freebsdswap"
+#, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "FreeBSD swap"
-msgstr "freebsdswap"
+msgstr "FreeBSD-sivutus"
 
 #: fs/filesystem.cpp:576
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "FAT16"
-msgstr ""
+msgstr "FAT16"
 
 #: fs/filesystem.cpp:577
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "FAT32"
-msgstr ""
+msgstr "FAT32"
 
 #: fs/filesystem.cpp:578
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "NTFS"
-msgstr ""
+msgstr "NTFS"
 
 #: fs/filesystem.cpp:579
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item filesystem name"
-#| msgid "reiser"
+#, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "ReiserFS"
-msgstr "reiser"
+msgstr "ReiserFS"
 
 #: fs/filesystem.cpp:580
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item filesystem name"
-#| msgid "reiser4"
+#, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "Reiser4"
-msgstr "reiser4"
+msgstr "Reiser4"
 
 #: fs/filesystem.cpp:581
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "XFS"
-msgstr ""
+msgstr "XFS"
 
 #: fs/filesystem.cpp:582
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "JFS"
-msgstr ""
+msgstr "JFS"
 
 #: fs/filesystem.cpp:583
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "HFS"
-msgstr ""
+msgstr "HFS"
 
 #: fs/filesystem.cpp:584
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "HFS Plus"
-msgstr ""
+msgstr "HFS Plus"
 
 #: fs/filesystem.cpp:585
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "UFS"
-msgstr ""
+msgstr "UFS"
 
 #: fs/filesystem.cpp:586
 #, kde-kuit-format
@@ -2014,23 +1971,19 @@ msgid "unformatted"
 msgstr "alustamaton"
 
 #: fs/filesystem.cpp:587
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item filesystem name"
-#| msgid "btrfs"
+#, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "Btrfs"
-msgstr "btrfs"
+msgstr "Btrfs"
 
 #: fs/filesystem.cpp:588
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "HPFS"
-msgstr ""
+msgstr "HPFS"
 
 #: fs/filesystem.cpp:589
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item partition role"
-#| msgid "LUKS"
+#, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "LUKS"
 msgstr "LUKS"
@@ -2039,63 +1992,61 @@ msgstr "LUKS"
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "OCFS2"
-msgstr ""
+msgstr "OCFS2"
 
 #: fs/filesystem.cpp:591
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "ZFS"
-msgstr ""
+msgstr "ZFS"
 
 #: fs/filesystem.cpp:592
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "exFAT"
-msgstr ""
+msgstr "exFAT"
 
 #: fs/filesystem.cpp:593
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "NILFS2"
-msgstr ""
+msgstr "NILFS2"
 
 #: fs/filesystem.cpp:594
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "LVM PV"
-msgstr ""
+msgstr "LVM PV"
 
 #: fs/filesystem.cpp:595
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "F2FS"
-msgstr ""
+msgstr "F2FS"
 
 #: fs/filesystem.cpp:596
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "UDF"
-msgstr ""
+msgstr "UDF"
 
 #: fs/filesystem.cpp:597
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "ISO 9660"
-msgstr ""
+msgstr "ISO 9660"
 
 #: fs/filesystem.cpp:598
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item partition role"
-#| msgid "LUKS"
+#, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "LUKS 2"
-msgstr "LUKS"
+msgstr "LUKS 2"
 
 #: fs/filesystem.cpp:599
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "FAT12"
-msgstr ""
+msgstr "FAT12"
 
 #: fs/filesystem.cpp:600
 #, kde-kuit-format
@@ -2113,21 +2064,19 @@ msgstr "BitLocker"
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "APFS"
-msgstr ""
+msgstr "APFS"
 
 #: fs/filesystem.cpp:603
 #, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "MINIX"
-msgstr ""
+msgstr "MINIX"
 
 #: fs/filesystem.cpp:604
-#, fuzzy, kde-kuit-format
-#| msgctxt "@item filesystem name"
-#| msgid "bcachefs"
+#, kde-kuit-format
 msgctxt "@item filesystem name"
 msgid "Bcachefs"
-msgstr "bcachefs"
+msgstr "Bcachefs"
 
 #: fs/filesystem.cpp:682 fs/luks.cpp:161
 #, kde-kuit-format
@@ -2148,6 +2097,8 @@ msgid ""
 "Choosing the cluster size is not supported for this file system with the "
 "tools that are installed."
 msgstr ""
+"Tälle tiedostojärjestelmällä ei asennetuilla työkaluilla tueta klusterikoon "
+"valintaa."
 
 #: fs/freebsdswap.cpp:77 fs/linuxswap.cpp:127
 #, kde-kuit-format
@@ -2624,33 +2575,32 @@ msgstr "Poista osio <filename>%1</filename>"
 #, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Source and target for copying do not overlap: Rollback is not required."
-msgstr ""
+msgstr "Kopioinnin lähde ja kohde eivät lomitu: palauttamista ei vaadita."
 
 #: jobs/job.cpp:69
 #, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Rollback from: First byte: %1, last byte: %2."
-msgstr ""
+msgstr "Palautus mistä: ensimmäinen tavu: %1, viimeinen tavu: %2."
 
 #: jobs/job.cpp:70
 #, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Rollback to: First byte: %1, last byte: %2."
-msgstr ""
+msgstr "Palautus mihin: ensimmäinen tavu: %1, viimeinen tavu: %2."
 
 #: jobs/job.cpp:74 jobs/job.cpp:80
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "Could not open file <filename>%1</filename> for writing."
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Could not open device <filename>%1</filename> to rollback copying."
-msgstr "Tiedostoa <filename>%1</filename> ei voitu avata kirjoitettavaksi."
+msgstr ""
+"Laitetta <filename>%1</filename> ei voitu avata palauttamiskopiointia varten."
 
 #: jobs/job.cpp:86
 #, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Rollback failed: Source or target are not devices."
-msgstr ""
+msgstr "Palauttaminen epäonnistui: joko lähde tai kohde ei ole laite."
 
 #: jobs/job.cpp:106
 #, kde-kuit-format
@@ -2702,12 +2652,11 @@ msgstr ""
 "ei voitu luoda."
 
 #: jobs/movefilesystemjob.cpp:65
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info/plain"
-#| msgid "Moving partition <filename>%1</filename> failed."
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Rollback for file system on partition <filename>%1</filename> failed."
-msgstr "Osion <filename>%1</filename> siirto epäonnistui."
+msgstr ""
+"Osion <filename>%1</filename> tiedostojärjestelmän palauttaminen epäonnistui."
 
 #: jobs/movefilesystemjob.cpp:67 jobs/restorefilesystemjob.cpp:89
 #: jobs/shredfilesystemjob.cpp:66
@@ -2757,13 +2706,12 @@ msgid "Resizing file system from %1 to %2 sectors."
 msgstr "Muutetaan tiedostojärjestelmän kokoa %1 sektorista %2 sektoriin."
 
 #: jobs/resizefilesystemjob.cpp:79
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info/plain"
-#| msgid "Resizing a %1 file system using internal backend functions."
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Resizing a %1 file system using internal backend functions."
 msgstr ""
-"Muutetaan %1-tiedostojärjestelmän kokoa sisäisen taustaosan toiminnoin."
+"Muutetaan %1-tiedostojärjestelmän kokoa sisäisillä "
+"taustajärjestelmäfunktioilla."
 
 #: jobs/resizefilesystemjob.cpp:94
 #, kde-kuit-format
@@ -2966,26 +2914,20 @@ msgstr ""
 "Työ sivuutetaan."
 
 #: jobs/setpartitionattributesjob.cpp:59
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info/plain"
-#| msgid "Failed to create new partition <filename>%1</filename>."
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Failed to set the attributes for the partition <filename>%1</filename>."
-msgstr "Uuden osion <filename>%1</filename> luominen epäonnistui."
+msgstr "Määritteiden asettaminen osiolle <filename>%1</filename> epäonnistui."
 
 #: jobs/setpartitionattributesjob.cpp:61
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid ""
-#| "Could not open partition table on device <filename>%1</filename> to set "
-#| "the system type for partition <filename>%2</filename>."
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid ""
 "Could not open partition table on device <filename>%1</filename> to set the "
 "attributes for the partition <filename>%2</filename>."
 msgstr ""
-"Laitteen <filename>%1</filename> osiotaulukkoa ei voitu avataosion <filename>"
-"%2</filename> järjestelmätyypin asettamiseksi."
+"Laitteen <filename>%1</filename> osiotaulukkoa ei saatu avattua määritteiden "
+"asettamiseksi osiolle <filename>%2</filename>."
 
 #: jobs/setpartitionattributesjob.cpp:63
 #, kde-kuit-format
@@ -3101,126 +3043,93 @@ msgid "Shred the file system on <filename>%1</filename>"
 msgstr "Hävitä tiedostojärjestelmä laitteelta <filename>%1</filename>"
 
 #: jobs/takeownershipjob.cpp:28
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid ""
-#| "File system on partition <filename>%1</filename> does not support setting "
-#| "labels. Job ignored."
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid "File system on <filename>%1</filename> does not support ownership."
-msgstr ""
-"Osion <filename>%1</filename> tiedostojärjestelmä ei tue nimiöiden "
-"asettamista. Työ sivuutetaan."
+msgstr "Osion <filename>%1</filename> tiedostojärjestelmä ei tue omistajuutta."
 
 #: jobs/takeownershipjob.cpp:36
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid "Resizing LUKS crypt on partition <filename>%1</filename>."
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid ""
 "Refusing to change ownership of critical mount point <filename>%1</filename>."
-msgstr "Muutetaan osion <filename>%1</filename> LUKS-salauksen kokoa."
+msgstr ""
+"Kieltäydytään muuttamasta kriittisen liitospisteen <filename>%1</filename> "
+"omistajuutta."
 
 #: jobs/takeownershipjob.cpp:60
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info/plain"
-#| msgid "Change the permissions of: <filename>%1</filename> to %2"
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid ""
 "Taking ownership of <filename>%1</filename> and its contents for user %2"
-msgstr "Muuta kohteen <filename>%1</filename> käyttöoikeuksiksi %2"
+msgstr ""
+"Asetetaan osion <filename>%1</filename> omistajaksi sisältöineen käyttäjä %2"
 
 #: jobs/takeownershipjob.cpp:62
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info/plain"
-#| msgid "Change the permissions of: <filename>%1</filename> to %2"
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Taking ownership of <filename>%1</filename> for user %2"
-msgstr "Muuta kohteen <filename>%1</filename> käyttöoikeuksiksi %2"
+msgstr "Asetetaan osion <filename>%1</filename> omistajaksi käyttäjä %2"
 
 #: jobs/trimjob.cpp:34
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Could not find the <command>fstrim</command> program."
-msgstr ""
+msgstr "<command>fstrim</command>-ohjelmaa ei löytynyt."
 
 #: jobs/trimjob.cpp:38
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid ""
-#| "File system on partition <filename>%1</filename> does not support setting "
-#| "labels. Job ignored."
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid ""
 "The file system on <filename>%1</filename> does not support discarding "
 "unused blocks."
 msgstr ""
-"Osion <filename>%1</filename> tiedostojärjestelmä ei tue nimiöiden "
-"asettamista. Työ sivuutetaan."
+"Osion <filename>%1</filename> tiedostojärjestelmä ei tue käyttämättömien "
+"lohkojen hylkäämistä."
 
 #: jobs/trimjob.cpp:42
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid ""
-#| "Create file system <filename>%1</filename> on partition <filename>%2</"
-#| "filename>"
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid ""
 "<filename>%1</filename> is no longer mounted at <filename>%2</filename>."
 msgstr ""
-"Luo osiolle <filename>%2</filename> <filename>%1</filename>-"
-"tiedostojärjestelmä"
+"Osiota <filename>%1</filename> ei ole enää liitetty sijaintiin <filename>%2</"
+"filename>."
 
 #: jobs/trimjob.cpp:46
-#, fuzzy, kde-kuit-format
-#| msgid "Could not open device <filename>%1</filename> for reading."
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid "<filename>%1</filename> is mounted read-only."
-msgstr ""
-"Ei voitu avata varmuuskopiotiedostoa <filename>%1</filename>, jolta "
-"palauttaa."
+msgstr "<filename>%1</filename> on liitetty vain luku -tilassa."
 
 #: jobs/trimjob.cpp:50
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid ""
-#| "File system on partition <filename>%1</filename> does not support setting "
-#| "labels. Job ignored."
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid ""
 "The device of <filename>%1</filename> does not support discarding blocks."
-msgstr ""
-"Osion <filename>%1</filename> tiedostojärjestelmä ei tue nimiöiden "
-"asettamista. Työ sivuutetaan."
+msgstr "Osion <filename>%1</filename> laite ei tue lohkojen hylkäämistä."
 
 #: jobs/trimjob.cpp:62
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info/plain"
-#| msgid ""
-#| "Updated NTFS boot sector for partition <filename>%1</filename> "
-#| "successfully."
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid ""
 "Discarding unused blocks on <filename>%1</filename> completed successfully."
 msgstr ""
-"NTFS-käynnistyssektori osiolla <filename>%1</filename> päivitetty "
-"onnistuneesti."
+"Käyttämättömien lohkojen hylkääminen laitteella <filename>%1</filename> "
+"onnistui."
 
 #: jobs/trimjob.cpp:64
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid "Could not create backup file <filename>%1</filename>."
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid "Could not discard unused blocks on <filename>%1</filename>."
-msgstr "Varmuuskopiotiedostoa <filename>%1</filename> ei voitu avata."
+msgstr ""
+"Ei voitu hylätä käyttämättömiä lohkoja osiolla <filename>%1</filename>."
 
 #: jobs/trimjob.cpp:73
-#, fuzzy, kde-kuit-format
-#| msgctxt "@label"
-#| msgid "Scanning device: <filename>%1</filename>"
+#, kde-kuit-format
 msgctxt "@info:progress"
 msgid "Discarding unused blocks on <filename>%1</filename>"
-msgstr "Etsitään laitetta: <filename>%1</filename>"
+msgstr "Hylätään käyttämättömiä lohkoja osiolla <filename>%1</filename>"
 
 #: ops/backupoperation.cpp:39
 #, kde-kuit-format
@@ -3320,9 +3229,7 @@ msgstr ""
 "alkaa kohdasta %4) laitteella <filename>%5</filename> ja kasvata se kokoon %6"
 
 #: ops/createfilesystemoperation.cpp:95 ops/newoperation.cpp:218
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress job status (error, warning, ...)"
-#| msgid "%1: %2"
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid "%1: %2"
 msgstr "%1: %2"
@@ -3645,36 +3552,29 @@ msgid "Set flags for partition <filename>%1</filename> to \"%2\""
 msgstr "Asetetaan osion <filename>%1</filename> valitsimiksi ”%2”"
 
 #: ops/setpartlabeloperation.cpp:59
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:status"
-#| msgid "Set label for partition <filename>%1</filename> to \"%2\""
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid "Set GPT partition label <filename>%1</filename> to \"%2\""
-msgstr "Muutetaan osion <filename>%1</filename> nimiöksi ”%2”"
+msgstr "Aseta GPT-osion <filename>%1</filename> nimiöksi ”%2”"
 
 #: ops/takeownershipoperation.cpp:73
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info/plain"
-#| msgid "Change the permissions of: <filename>%1</filename> to %2"
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid "Take ownership of <filename>%1</filename> and its contents for user %2"
-msgstr "Muuta kohteen <filename>%1</filename> käyttöoikeuksiksi %2"
+msgstr ""
+"Aseta osion <filename>%1</filename> omistajuus sisältöineen käyttäjälle %2"
 
 #: ops/takeownershipoperation.cpp:75
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info/plain"
-#| msgid "Change the permissions of: <filename>%1</filename> to %2"
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid "Take ownership of <filename>%1</filename> for user %2"
-msgstr "Muuta kohteen <filename>%1</filename> käyttöoikeuksiksi %2"
+msgstr "Aseta osion <filename>%1</filename> omistajuus käyttäjälle %2"
 
 #: ops/trimoperation.cpp:103
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:progress"
-#| msgid "Shred the file system on <filename>%1</filename>"
+#, kde-kuit-format
 msgctxt "@info:status"
 msgid "Discard unused blocks on <filename>%1</filename>"
-msgstr "Hävitä tiedostojärjestelmä laitteelta <filename>%1</filename>"
+msgstr "Hylkää osion <filename>%1</filename> käyttämättömät lohkot"
 
 #: plugins/geom/geompartitiontable.cpp:91
 #: plugins/sfdisk/sfdiskpartitiontable.cpp:65
