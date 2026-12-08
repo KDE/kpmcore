@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 01:10+0000\n"
-"PO-Revision-Date: 2026-11-19 19:39+0300\n"
+"PO-Revision-Date: 2026-12-07 17:31+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1520,7 +1520,7 @@ msgstr "dayanıklılık azaldı"
 #, kde-kuit-format
 msgctxt "@item:intable NVMe critical warning"
 msgid "media in read-only mode"
-msgstr "ortam saltokunur kipte"
+msgstr "ortam salt okunur kipte"
 
 #: core/smartnvmehealth.cpp:100
 #, kde-kuit-format
@@ -1532,7 +1532,7 @@ msgstr "dalgalanan bellek yedeği alınamadı"
 #, kde-kuit-format
 msgctxt "@item:intable NVMe critical warning"
 msgid "persistent memory region read-only"
-msgstr "kalıcı bellek saltokunur"
+msgstr "kalıcı bellek salt okunur"
 
 #: core/smartnvmehealth.cpp:104
 #, kde-kuit-format
@@ -3153,7 +3153,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "<filename>%1</filename> is mounted read-only."
-msgstr "<filename>%1</filename>, saltokunur olarak bağlı."
+msgstr "<filename>%1</filename>, salt okunur olarak bağlı."
 
 #: jobs/trimjob.cpp:50
 #, kde-kuit-format
