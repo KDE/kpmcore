@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: partitionmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 01:10+0000\n"
-"PO-Revision-Date: 2026-11-11 23:00+0200\n"
+"PO-Revision-Date: 2026-12-19 09:16+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -473,7 +473,7 @@ msgstr "Время раскрутки"
 msgctxt "SMART attr description"
 msgid "Average time of spindle spin up from zero RPM to fully operational."
 msgstr ""
-"Время раскрутки пакета дисков из состояния покоя до рабочей скорости. Растет "
+"Время раскрутки пакета дисков из состояния покоя до рабочей скорости. Растёт "
 "при износе механики (повышенное трение в подшипнике и т. п.), также может "
 "свидетельствовать о некачественном питании (например, просадке напряжения "
 "при старте диска)."
@@ -569,7 +569,7 @@ msgstr "Продолжительность работы"
 #, kde-format
 msgctxt "SMART attr description"
 msgid "Count of hours in power-on state."
-msgstr "Количество часов, проведённых во включенном состоянии."
+msgstr "Количество часов, проведённых во включённом состоянии."
 
 #: core/smartattribute.cpp:110
 #, kde-format
@@ -1733,7 +1733,7 @@ msgstr "Немного дефектных секторов."
 #, kde-kuit-format
 msgctxt "@item"
 msgid "Is being used outside of its design parameters right now."
-msgstr "Сейчас используется за пределами ее конструктивных параметров."
+msgstr "Сейчас используется за пределами её конструктивных параметров."
 
 #: core/smartstatus.cpp:159
 #, kde-kuit-format
