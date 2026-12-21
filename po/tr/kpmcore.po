@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 01:10+0000\n"
-"PO-Revision-Date: 2026-12-07 17:31+0300\n"
+"PO-Revision-Date: 2026-12-20 13:30+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -268,7 +268,7 @@ msgstr "yok"
 #, kde-kuit-format
 msgctxt "@item partition flag"
 msgid "boot"
-msgstr "önyükleme"
+msgstr "ön yükleme"
 
 #: core/partitiontable.cpp:182
 #, kde-kuit-format
@@ -352,7 +352,7 @@ msgstr "diag"
 #, kde-kuit-format
 msgctxt "@item partition flag"
 msgid "legacy-boot"
-msgstr "eski-önyükleme"
+msgstr "eski-ön yükleme"
 
 #: core/partitiontable.cpp:210
 #, kde-kuit-format
@@ -2278,7 +2278,7 @@ msgid ""
 "Updating boot sector for NTFS file system on partition <filename>%1</"
 "filename>."
 msgstr ""
-"<filename>%1</filename> bölüntüsünde NTFS dosya sistemi önyükleme dilimi "
+"<filename>%1</filename> bölüntüsünde NTFS dosya sistemi ön yükleme dilimi "
 "güncelleme desteklenmiyor."
 
 #: fs/ntfs.cpp:246 fs/ntfs.cpp:254
@@ -2288,7 +2288,7 @@ msgid ""
 "Could not write new start sector to partition <filename>%1</filename> when "
 "trying to update the NTFS boot sector."
 msgstr ""
-"NTFS önyükleme dilimini güncellemeye çalışılırken <filename>%1</filename> "
+"NTFS ön yükleme dilimini güncellemeye çalışılırken <filename>%1</filename> "
 "bölüntüsü üzerine yeni başlangıç dilimi yazılamadı."
 
 #: fs/ntfs.cpp:258
@@ -2297,7 +2297,7 @@ msgctxt "@info:progress"
 msgid ""
 "Updated NTFS boot sector for partition <filename>%1</filename> successfully."
 msgstr ""
-"<filename>%1</filename> bölüntüsü için NTFS önyükleme dilimi başarıyla "
+"<filename>%1</filename> bölüntüsü için NTFS ön yükleme dilimi başarıyla "
 "güncellendi."
 
 #: fs/xfs.cpp:221
