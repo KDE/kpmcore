@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:16+0000\n"
-"PO-Revision-Date: 2026-11-19 19:39+0300\n"
+"PO-Revision-Date: 2026-12-29 23:28+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1111,7 +1111,7 @@ msgstr "Çevrim Dışı Arama Başarımı"
 #, kde-format
 msgctxt "SMART attr description"
 msgid "Drive's seek performance during its internal tests."
-msgstr "Dahili testlerde sürücünün arama başarımı."
+msgstr "Dâhilî testlerde sürücünün arama başarımı."
 
 #: core/smartattribute.cpp:154
 #, kde-format
@@ -2759,7 +2759,7 @@ msgstr "Dosya sistemi %1 dilimden %2 dilime yeniden boyutlandırılıyor."
 msgctxt "@info:progress"
 msgid "Resizing a %1 file system using internal backend functions."
 msgstr ""
-"Dahili arka uç işlevleri kullanılarak bir %1 dosya sistemi yeniden "
+"Dâhilî arka uç işlevleri kullanılarak bir %1 dosya sistemi yeniden "
 "boyutlandırılıyor."
 
 #: jobs/resizefilesystemjob.cpp:94
