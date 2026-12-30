@@ -41,7 +41,7 @@ msgstr "%1 – %2 (%3)"
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "An error occurred while running lvdisplay."
-msgstr "lvdisplayʼni işga tuşirişda xatolik yuz berdi."
+msgstr "lvdisplayni işga tuşirişda xatolik yuz berdi."
 
 #: core/operationstack.cpp:101
 #, kde-kuit-format
@@ -604,7 +604,7 @@ msgstr "Qattiq diskning töliq yoqiş/öçiriş sikllari soni."
 #, kde-format
 msgctxt "SMART attr name"
 msgid "Soft Read Error Rate"
-msgstr "Yumşoq öqiş xatolari tezligi"
+msgstr "Dasturiy öqiş xatolari tezligi"
 
 #: core/smartattribute.cpp:113
 #, kde-format
@@ -739,7 +739,7 @@ msgstr "SSD işlatilgan zaxira bloklarning umumiy soni"
 #, kde-format
 msgctxt "SMART attr description"
 msgid "\"Pre-Fail\" Samsung attribute."
-msgstr "Samsungʼning «Pre-Fail» (nosozlikdan oldingi) atributi."
+msgstr "Samsungning «Pre-Fail» (nosozlikdan oldingi) atributi."
 
 #: core/smartattribute.cpp:124
 #, kde-format
@@ -751,7 +751,7 @@ msgstr "SSD işlatilmagan zaxira bloklarning umumiy soni"
 #, kde-format
 msgctxt "SMART attr description"
 msgid "\"Pre-Fail\" HP attribute."
-msgstr "HPʼning «Pre-Fail» (nosozlikdan oldingi) atributi."
+msgstr "HPning «Pre-Fail» (nosozlikdan oldingi) atributi."
 
 #: core/smartattribute.cpp:125
 #, kde-format
@@ -2144,13 +2144,13 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@title:menu"
 msgid "Activate swap"
-msgstr "Swapʼni faollaştiriş"
+msgstr "Swapni faollaştiriş"
 
 #: fs/freebsdswap.cpp:82 fs/linuxswap.cpp:132
 #, kde-kuit-format
 msgctxt "@title:menu"
 msgid "Deactivate swap"
-msgstr "Swapʼni faolsizlantiriş"
+msgstr "Swapni faolsizlantiriş"
 
 #: fs/jfs.cpp:155
 #, kde-kuit-format
