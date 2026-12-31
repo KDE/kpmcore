@@ -31,6 +31,7 @@ SPDX-License-Identifier: CC0-1.0
       <description xml:lang="ja">パーティションマネージャのヘルパーを管理者権限で実行</description>
       <description xml:lang="ka">დანაყოფების მმართველის პრივილეგირებული დამხმარის გაშვება</description>
       <description xml:lang="ko">상위 권한으로 파티션 관리자 도우미 실행</description>
+      <description xml:lang="lv">Palaist priviliģēto nodalījumu pārvaldnieka palīgu</description>
       <description xml:lang="nl">Hulpprogramma voor partitiebeheerder met extra rechten uitvoeren</description>
       <description xml:lang="pl">Uruchom uprzywilejowane zarządzanie partycjami</description>
       <description xml:lang="pt">Executar o utilitário privilegiado do gestor de partições</description>
@@ -72,6 +73,7 @@ SPDX-License-Identifier: CC0-1.0
       <message xml:lang="ja">ディスクの管理には認証が必要です。</message>
       <message xml:lang="ka">დისკების სამართავად გაიარეთ ავთენტიკაცია.</message>
       <message xml:lang="ko">디스크를 관리하려면 인증하십시오.</message>
+      <message xml:lang="lv">Autentificējieties, lai pārvaldītu diskus.</message>
       <message xml:lang="nl">Authenticeren om schijven te beheren.</message>
       <message xml:lang="pl">Uwierzytelnij, aby zarządzać dyskami.</message>
       <message xml:lang="pt">Autentique-se para gerir os discos.</message>
